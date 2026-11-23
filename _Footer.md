@@ -1,0 +1,1 @@
+GNOST helps developers understand unfamiliar codebases by automatically identifying entry points, execution flow, and core logic.
